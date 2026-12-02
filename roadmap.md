@@ -1,0 +1,19 @@
+# Current tasks
+- [x] Add an accessible entry to the existing demo admin panel and verify it.
+- [x] Add and verify cartoon correct-answer celebrations in the arena for grades 1–5.
+- [x] Add persistent UZB / RUS / ENG language selection and translate shared screens.
+- [x] Audit marked learning sections, repair confirmed errors, and verify navigation and forms.
+- [x] Add coordinated animation across public and learning pages, including backgrounds, entrances, and controls.
+- [x] Verify animated navigation and reduced-motion behavior.
+- [x] Match website surfaces and backgrounds to the uploaded educational reference.
+- [x] Verify the updated public pages and mobile layout.
+- [x] Replace the marked teacher studio, tutor, and settings placeholders with usable demo screens.
+- [x] Refresh the workspace background with an educational visual and subtle texture.
+- [x] Verify creation, tutor replies, settings persistence, and mobile layouts.
+- [x] Check and repair existing site errors.
+- [x] Add genuine interactive 3D visuals and richer motion.
+- [x] Add book-page navigation transitions.
+- [x] Complete the profile screen using existing demo data.
+- [x] Verify navigation, 3D rendering, and existing tests.
+- [x] Rename the site to IT Avlod with the reference logo mark, slogan, and favicon.
+- [x] Verify the new brand in headers, titles, and metadata with a clean console.
